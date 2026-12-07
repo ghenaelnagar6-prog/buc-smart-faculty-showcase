@@ -18,7 +18,13 @@ A bilingual (Arabic/English) website and smart-faculty platform for the **Facult
 <img width="942" height="432" alt="لقطة شاشة 2026-12-07 235536" src="https://github.com/user-attachments/assets/38018499-7d73-458e-b133-9783c177e791" />
 
 <img width="927" height="431" alt="لقطة شاشة 2026-12-07 235650" src="https://github.com/user-attachments/assets/a861e0ef-742f-4f26-bedc-0414cc5f76fa" />
+## What the website offers
 
+- Bilingual interface (Arabic / English)
+- Academic programs and admissions guidance for new applicants
+- School news and events
+- "Mr. Porter", a public assistant chatbot that answers student and applicant questions
+- Student services, forms, and a digital library
 ## Team
 
 Built by a student team during training at BUC. I contributed to the faculty's public website as part of this team.
